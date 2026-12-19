@@ -1,6 +1,6 @@
 <div align="center">
   <h1><code>boalq</code></h1>
-  <p>DevOps & Cloud · Go</p>
+  <p>Go · DevOps & Cloud</p>
 
   <a href="https://boalq.github.io">
     <img src="https://img.shields.io/badge/Website-0d1117?style=flat-square&logo=googlechrome&logoColor=c9d1d9" alt="Website" />
@@ -55,7 +55,7 @@
         <td><code>Go</code> <code>Goroutines</code> <code>REST</code></td>
       </tr>
       <tr>
-        <td><a href="https://github.com/boalq/home-lab"><b>Home-Lab</b></a></td>
+        <td><a href="https://github.com/boalq/home-lab"><b>Home-Lab</b></a>(Repo soon)</td>
         <td>Self-hosted containerized infrastructure</td>
         <td><code>Debian</code> <code>Docker</code> <code>Linux</code></td>
       </tr>
