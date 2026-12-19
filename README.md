@@ -8,6 +8,9 @@
   <a href="https://github.com/boalq">
     <img src="https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=c9d1d9" alt="GitHub" />
   </a>
+ <a href="https://x.com/boalq_">
+   <img src="https://img.shields.io/badge/X-0d1117?style=flat-square&logo=x&logoColor=c9d1d9" alt="X" />
+ </a>
 </div>
 
 <br>
