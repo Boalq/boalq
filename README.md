@@ -47,7 +47,7 @@
       <tr>
         <td><a href="https://github.com/boalq/libfinale"><b>Libfinale</b></a></td>
         <td>REST API with unit, E2E, Docker &amp; persistence CI</td>
-        <td><code>Go</code> <code>PostgreSQL</code> <code>Docker</code></td>
+        <td><code>Go</code> <code>PostgreSQL</code> <code>Docker</code> <code>GitHub Actions</code></td>
       </tr>
       <tr>
         <td><a href="https://github.com/boalq/worker-colony"><b>Worker-Colony</b></a></td>
