@@ -55,7 +55,7 @@
         <td><code>Go</code> <code>Goroutines</code> <code>REST</code></td>
       </tr>
       <tr>
-        <td><a href="https://github.com/boalq/home-lab"><b>Home-Lab</b></a>(Repo soon)</td>
+        <td><a href="https://github.com/boalq/home-lab"><b>Home-Lab</b></a><br>(Repo soon)</td>
         <td>Self-hosted containerized infrastructure</td>
         <td><code>Debian</code> <code>Docker</code> <code>Linux</code></td>
       </tr>
