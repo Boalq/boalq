@@ -31,11 +31,34 @@
 
 <br>
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| **[Libfinale](https://github.com/boalq/libfinale)** | REST API with unit, E2E, Docker & persistence CI | `Go` `PostgreSQL` `Docker` |
-| **[Worker-Colony](https://github.com/boalq/worker-colony)** | Concurrent worker pool & task dispatch API | `Go` `Goroutines` `REST` |
-| **[Home-Lab](https://github.com/boalq/home-lab)** | Self-hosted containerized infrastructure | `Debian` `Docker` `Linux` |
+<div align="center">
+  <table>
+    <thead>
+      <tr>
+        <th>Project</th>
+        <th>Focus</th>
+        <th>Stack</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a href="https://github.com/boalq/libfinale"><b>Libfinale</b></a></td>
+        <td>REST API with unit, E2E, Docker &amp; persistence CI</td>
+        <td><code>Go</code> <code>PostgreSQL</code> <code>Docker</code></td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/boalq/worker-colony"><b>Worker-Colony</b></a></td>
+        <td>Concurrent worker pool &amp; task dispatch API</td>
+        <td><code>Go</code> <code>Goroutines</code> <code>REST</code></td>
+      </tr>
+      <tr>
+        <td><a href="https://github.com/boalq/home-lab"><b>Home-Lab</b></a></td>
+        <td>Self-hosted containerized infrastructure</td>
+        <td><code>Debian</code> <code>Docker</code> <code>Linux</code></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 <br>
 
