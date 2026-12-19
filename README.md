@@ -1,6 +1,6 @@
 <div align="center">
   <h1><code>boalq</code></h1>
-  <p>Computer Engineering · DevOps & Cloud · Systems</p>
+  <p>DevOps & Cloud · Go</p>
 
   <a href="https://boalq.github.io">
     <img src="https://img.shields.io/badge/Website-0d1117?style=flat-square&logo=googlechrome&logoColor=c9d1d9" alt="Website" />
